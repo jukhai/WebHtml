@@ -1,4 +1,5 @@
 # GitHub # 配置網頁
+連接 **https://github.com/**
 1. 先開一個 new repository 
    設定網頁名稱
 2. 生成 第一個 **HOMEPAGE 檔案**  index.html / 可以 上傳已經寫好的
